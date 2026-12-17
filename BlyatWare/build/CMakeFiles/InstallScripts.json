@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Blink Russia/BlyatWare/build/cmake_install.cmake",
+		"D:/Blink Russia/BlyatWare/build/_deps/glfw-build/cmake_install.cmake",
+		"D:/Blink Russia/BlyatWare/build/_deps/glfw-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
