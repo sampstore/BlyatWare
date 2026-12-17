@@ -20,6 +20,14 @@ public:
     VkQueue GetGraphicsQueue() const { return graphicsQueue; }
     VkQueue GetPresentQueue() const { return presentQueue; }
 
+    uint32_t GetGraphicsQueueFamily() const {
+        return queueIndices.graphicsFamily;
+    }
+
+    uint32_t GetPresentQueueFamily() const {
+        return queueIndices.presentFamily;
+    }
+
 private:
     struct QueueFamilyIndices {
         uint32_t graphicsFamily = UINT32_MAX;
